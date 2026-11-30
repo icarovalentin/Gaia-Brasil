@@ -176,6 +176,8 @@ describe("menuLabels", () => {
     ["AR_eg", "نسخ الصورة"],
     ["es-MX", "Copiar imagen"],
     ["es-419", "Copiar imagen"],
+    ["pt-BR", "Copiar imagem"],
+    ["pt_PT", "Copiar imagem"],
     ["en-US", "Copy image"],
     ["fr", "Copy image"],
     ["", "Copy image"],

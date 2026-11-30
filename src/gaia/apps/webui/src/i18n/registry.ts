@@ -18,6 +18,7 @@
  */
 
 import { ar } from './locales/ar';
+import { esLatam } from './locales/es-419';
 import { en } from './locales/en';
 import { ptBR } from './locales/pt-BR';
 import type { Locale, LocaleMeta, MessageKey, PluralKey } from './types';
@@ -25,7 +26,7 @@ import type { Locale, LocaleMeta, MessageKey, PluralKey } from './types';
 export type { Locale, LocaleMeta, MessageKey, PluralKey } from './types';
 
 /** Registered locales, in the order Settings lists them. English is the source and comes first. */
-export const LOCALES: readonly Locale[] = [en, ar, ptBR];
+export const LOCALES: readonly Locale[] = [en, ar, ptBR, esLatam];
 
 export const DEFAULT_LOCALE = en.meta.code;
 
